@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saurabh Roadlines — Transport &amp; Logistics</title>
+  <meta name="description" content="Saurabh Roadlines provides safe and reliable transport with Bolero Pickup, Eicher 14 FT, and Eicher 17 FT in Latur, Maharashtra." />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-dark: #090d16;
+      --slate: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg-alt: #f8fafc;
+      --white: #ffffff;
+      --yellow: #f59e0b;
+      --yellow-hover: #d97706;
+      --green: #16a34a;
+      --green-hover: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section[id] {
+      scroll-margin-top: 96px;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      color: var(--navy);
+      background: var(--white);
+      line-height: 1.5;
+      padding-bottom: 96px;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--navy-dark);
+      color: #e2e8f0;
+      font-size: 13px;
+      padding: 8px 16px;
+    }
+
+    .top-bar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px 16px;
+    }
+
+    .top-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .top-bar a {
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 500;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--navy);
+    }
+
+    .logo-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: var(--yellow);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 18px;
+      line-height: 1.15;
+      font-weight: 800;
+    }
+
+    .brand-text p {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .lang-btn {
+      border: 1.5px solid var(--navy);
+      background: var(--white);
+      color: var(--navy);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .lang-btn:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, rgba(9, 13, 22, 0.92), rgba(15, 23, 42, 0.82)),
+        url("images/hero-truck.jpg") center/cover no-repeat;
+      color: var(--white);
+      padding: 64px 16px;
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      color: #fde68a;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h2 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.15;
+      margin-bottom: 14px;
+      max-width: 720px;
+    }
+
+    .hero p {
+      color: #e2e8f0;
+      max-width: 640px;
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-call {
+      background: var(--yellow);
+      color: var(--navy-dark);
+    }
+
+    .btn-call:hover {
+      background: var(--yellow-hover);
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--green-hover);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--navy);
+      border: 1.5px solid var(--navy);
+      font-size: 14px;
+      width: 100%;
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    /* Sections */
+    .section {
+      padding: 56px 16px;
+    }
+
+    .section-alt {
+      background: var(--bg-alt);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: 800;
+    }
+
+    .section-underline {
+      width: 64px;
+      height: 4px;
+      background: var(--yellow);
+      margin: 10px auto 28px;
+      border-radius: 999px;
+    }
+
+    /* Fleet Cards */
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .fleet-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+
+    .fleet-media {
+      height: 160px;
+      background: #f1f5f9;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .fleet-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .fleet-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .fleet-meta {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--yellow-hover);
+      text-transform: uppercase;
+    }
+
+    .fleet-body h3 {
+      font-size: 20px;
+    }
+
+    .fleet-body p {
+      color: var(--slate);
+      font-size: 14px;
+      flex: 1;
+    }
+
+    /* Routes */
+    .routes-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .route-pill {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--navy);
+    }
+
+    /* Booking Form */
+    .booking-card {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    .form-note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Ratings & Reviews */
+    .review-summary {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .review-summary span {
+      color: var(--yellow);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+
+    .stars {
+      color: var(--yellow);
+      font-size: 17px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .review-text {
+      color: var(--slate);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .review-author {
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .star-picker {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .star-btn {
+      background: var(--bg-alt);
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 16px;
+      color: var(--yellow);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .star-btn.active {
+      background: #fef3c7;
+      border-color: var(--yellow);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 32px 16px 40px;
+      font-size: 14px;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    footer a {
+      color: var(--yellow);
+      text-decoration: none;
+    }
+
+    .footer-links {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background-color: var(--green);
+      color: var(--white);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.4);
+      z-index: 1000;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .floating-wa:hover {
+      background-color: var(--green-hover);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <a href="tel:+919423826780">☎ +91 94238 26780</a>
+        <span data-en="⌖ Latur, Maharashtra" data-mr="⌖ लातूर, महाराष्ट्र">⌖ Latur, Maharashtra</span>
+      </div>
+      <a href="https://wa.me/919423826780?text=Hello%20Saurabh%20Roadlines%2C%20I%20want%20to%20inquire%20about%20transport." target="_blank" rel="noopener noreferrer"
+         data-en="WhatsApp: Chat with us" data-mr="व्हॉट्सॲप: संपर्क साधा">
+        WhatsApp: Chat with us
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <div class="logo-box">SR</div>
+        <div class="brand-text">
+          <h1>SAURABH ROADLINES</h1>
+          <p data-en="TRANSPORT &amp; LOGISTICS" data-mr="ट्रान्सपोर्ट आणि लॉजिस्टिक्स">TRANSPORT &amp; LOGISTICS</p>
+        </div>
+      </a>
+      <button type="button" class="lang-btn" id="langToggle" onclick="toggleLanguage()">मराठी</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge" data-en="SAFE • RELIABLE • ON TIME" data-mr="सुरक्षित • विश्वासार्ह • वेळेवर सेवा">
+        SAFE • RELIABLE • ON TIME
+      </div>
+      <h2 data-en="Your Trusted Transport Partner" data-mr="तुमचा विश्वासार्ह ट्रान्सपोर्ट पार्टनर">
+        Your Trusted Transport Partner
+      </h2>
+      <p data-en="Saurabh Roadlines provides transport support with a fleet that includes Bolero Pickup, Eicher 14 FT and Eicher 17 FT."
+         data-mr="सौरभ रोडलाईन्सकडे बोलेरो पिकअप, आयशर १४ फूट आणि आयशर १७ फूट गाड्यांची सुरक्षित व वेळेवर वाहतूक सेवा उपलब्ध आहे.">
+        Saurabh Roadlines provides transport support with a fleet that includes Bolero Pickup, Eicher 14 FT and Eicher 17 FT.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:+919423826780" class="btn btn-call" data-en="☎ Call Now" data-mr="☎ कॉल करा">☎ Call Now</a>
+        <a href="#booking" class="btn btn-whatsapp" data-en="Book Vehicle" data-mr="गाडी बुक करा">Book Vehicle</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet Section -->
+  <section class="section" id="fleet">
+    <div class="container">
+      <h2 class="section-title" data-en="Our Fleet" data-mr="आमच्या गाड्या">Our Fleet</h2>
+      <div class="section-underline"></div>
+
+      <div class="fleet-grid">
+        <div class="fleet-card">
+          <div class="fleet-media">
+            <img src="images/bolero.jpg" alt="Bolero Pickup" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span style="display:none; font-size:44px;">🛻</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-meta" data-en="Up to ~1.5 Tons" data-mr="अंदाजे १.५ टन क्षमता">Up to ~1.5 Tons</div>
+            <h3>Bolero Pickup</h3>
+            <p data-en="Ideal for local and short-distance goods delivery, agricultural produce, and small commercial loads."
+               data-mr="स्थानिक व जवळच्या अंतरावरील मालवाहतूक, शेतीमाल आणि लहान लोडसाठी उत्तम.">
+              Ideal for local and short-distance goods delivery, agricultural produce, and small commercial loads.
+            </p>
+            <button type="button" class="btn btn-outline" onclick="selectVehicleAndScroll('Bolero Pickup')"
+                    data-en="Book Bolero Pickup" data-mr="बोलेरो पिकअप बुक करा">
+              Book Bolero Pickup
+            </button>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-media">
+            <img src="images/eicher14.jpg" alt="Eicher 14 FT" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span style="display:none; font-size:44px;">🚚</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-meta" data-en="Mid-size Intercity" data-mr="मध्यम अंतर वाहतूक">Mid-size Intercity</div>
+            <h3>Eicher 14 FT</h3>
+            <p data-en="Best suited for medium commercial loads, shifting, and inter-city transport across Maharashtra."
+               data-mr="मध्यम व्यावसायिक माल, शिफ्टिंग आणि संपूर्ण महाराष्ट्रात शहर ते शहर वाहतुकीसाठी योग्य.">
+              Best suited for medium commercial loads, shifting, and inter-city transport across Maharashtra.
+            </p>
+            <button type="button" class="btn btn-outline" onclick="selectVehicleAndScroll('Eicher 14 FT')"
+                    data-en="Book Eicher 14 FT" data-mr="आयशर १४ फूट बुक करा">
+              Book Eicher 14 FT
+            </button>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-media">
+            <img src="images/eicher17.jpg" alt="Eicher 17 FT" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span style="display:none; font-size:44px;">🚛</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-meta" data-en="Heavy &amp; Bulk" data-mr="मोठा व हेवी लोड">Heavy &amp; Bulk</div>
+            <h3>Eicher 17 FT</h3>
+            <p data-en="Heavy-duty transport option for bulk goods, industrial cargo, and long-distance deliveries."
+               data-mr="मोठ्या प्रमाणातील माल, इंडस्ट्रियल कार्गो आणि लांब पल्ल्याच्या वाहतुकीसाठी सक्षम.">
+              Heavy-duty transport option for bulk goods, industrial cargo, and long-distance deliveries.
+            </p>
+            <button type="button" class="btn btn-outline" onclick="selectVehicleAndScroll('Eicher 17 FT')"
+                    data-en="Book Eicher 17 FT" data-mr="आयशर १७ फूट बुक करा">
+              Book Eicher 17 FT
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Routes Section -->
+  <section class="section section-alt" id="routes">
+    <div class="container">
+      <h2 class="section-title" data-en="Major Routes" data-mr="प्रमुख मार्ग">Major Routes</h2>
+      <div class="section-underline"></div>
+      <div class="routes-grid">
+        <div class="route-pill" data-en="Latur ↔ Pune" data-mr="लातूर ↔ पुणे">Latur ↔ Pune</div>
+        <div class="route-pill" data-en="Latur ↔ Mumbai" data-mr="लातूर ↔ मुंबई">Latur ↔ Mumbai</div>
+        <div class="route-pill" data-en="Latur ↔ Dharashiv" data-mr="लातूर ↔ धाराशिव">Latur ↔ Dharashiv</div>
+        <div class="route-pill" data-en="Latur ↔ Solapur" data-mr="लातूर ↔ सोलापूर">Latur ↔ Solapur</div>
+        <div class="route-pill" data-en="Latur ↔ Hyderabad" data-mr="लातूर ↔ हैदराबाद">Latur ↔ Hyderabad</div>
+        <div class="route-pill" data-en="All Maharashtra" data-mr="संपूर्ण महाराष्ट्र">All Maharashtra</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form Section -->
+  <section class="section" id="booking">
+    <div class="container">
+      <h2 class="section-title" data-en="Book a Vehicle" data-mr="गाडी बुक करा">Book a Vehicle</h2>
+      <div class="section-underline"></div>
+
+      <div class="booking-card">
+        <form id="bookingForm" onsubmit="submitToWhatsApp(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickup" data-en="Pickup City / Village" data-mr="पिकअप शहर / गाव">Pickup City / Village</label>
+              <input type="text" id="pickup" class="form-control" placeholder="e.g. Latur" required />
+            </div>
+            <div class="form-group">
+              <label for="destination" data-en="Destination City / Village" data-mr="डेस्टिनेशन शहर / गाव">Destination City / Village</label>
+              <input type="text" id="destination" class="form-control" placeholder="e.g. Pune" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="vehicle" data-en="Select Vehicle" data-mr="गाडी निवडा">Select Vehicle</label>
+              <select id="vehicle" class="form-control" required>
+                <option value="">Choose a vehicle</option>
+                <option value="Bolero Pickup">Bolero Pickup</option>
+                <option value="Eicher 14 FT">Eicher 14 FT</option>
+                <option value="Eicher 17 FT">Eicher 17 FT</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pickupDate" data-en="Pickup Date" data-mr="पिकअप तारीख">Pickup Date</label>
+              <input type="date" id="pickupDate" class="form-control" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="goodsType" data-en="Goods Type" data-mr="मालाचा प्रकार">Goods Type</label>
+              <input type="text" id="goodsType" class="form-control" placeholder="Agri, Shifting, Industrial" />
+            </div>
+            <div class="form-group">
+              <label for="weight" data-en="Approx. Weight (in Tons)" data-mr="अंदाजे वजन (टनात)">Approx. Weight (in Tons)</label>
+              <input type="number" step="0.1" min="0.1" id="weight" class="form-control" placeholder="e.g. 5" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mobile" data-en="Mobile Number" data-mr="मोबाईल नंबर">Mobile Number</label>
+            <input type="tel" id="mobile" class="form-control" pattern="[0-9]{10}" placeholder="10-digit mobile number" required />
+          </div>
+
+          <button type="submit" id="bookingSubmitBtn" class="btn btn-whatsapp" style="width:100%;"
+                  data-en="Send Booking on WhatsApp" data-mr="व्हॉट्सॲपवर बुकिंग पाठवा">
+            Send Booking on WhatsApp
+          </button>
+
+          <p class="form-note" data-en="Your details will open directly in WhatsApp for quick confirmation."
+             data-mr="तुमची माहिती त्वरित कन्फर्मेशनसाठी थेट व्हॉट्सॲपवर उघडेल.">
+            Your details will open directly in WhatsApp for quick confirmation.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Ratings & Reviews Section -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <h2 class="section-title" data-en="Customer Ratings &amp; Reviews" data-mr="ग्राहकांचे रेटिंग आणि अनुभव">
+        Customer Ratings &amp; Reviews
+      </h2>
+      <div class="section-underline"></div>
+
+      <div class="review-summary">
+        <span>★★★★★</span> 4.9 / 5
+        <small data-en="Based on verified trips" data-mr="प्रत्यक्ष ट्रिप्सवरून">Based on verified trips</small>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text" data-en="On-time pickup from Latur to Pune and polite driver." data-mr="लातूर ते पुणे वेळेवर पिकअप आणि नम्र ड्रायव्हर.">
+            On-time pickup from Latur to Pune and polite driver.
+          </p>
+          <div class="review-author" data-en="- Rajesh Patil, Latur" data-mr="- राजेश पाटील, लातूर">- Rajesh Patil, Latur</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text" data-en="Reasonable rates for Bolero Pickup and safe handling." data-mr="बोलेरो पिकअपसाठी योग्य दर आणि सुरक्षित हाताळणी.">
+            Reasonable rates for Bolero Pickup and safe handling.
+          </p>
+          <div class="review-author" data-en="- Sachin Deshmukh, Dharashiv" data-mr="- सचिन देशमुख, धाराशिव">- Sachin Deshmukh, Dharashiv</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★☆</div>
+          <p class="review-text" data-en="Quick WhatsApp response and smooth delivery." data-mr="व्हॉट्सॲपवर लगेच प्रतिसाद आणि सुरळीत डिलिव्हरी.">
+            Quick WhatsApp response and smooth delivery.
+          </p>
+          <div class="review-author" data-en="- Vijay Kulkarni, Solapur" data-mr="- विजय कुलकर्णी, सोलापूर">- Vijay Kulkarni, Solapur</div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <h3 style="margin-bottom:10px; font-size:18px;" data-en="Rate Your Trip" data-mr="तुमचा अनुभव रेट करा">Rate Your Trip</h3>
+        <form id="reviewForm" onsubmit="submitReviewToWhatsApp(event)">
+          <div class="star-picker" id="starPicker" aria-label="Rating out of 5">
+            <button type="button" class="star-btn active" data-val="5" onclick="setRating(5)">★★★★★</button>
+            <button type="button" class="star-btn" data-val="4" onclick="setRating(4)">4★</button>
+            <button type="button" class="star-btn" data-val="3" onclick="setRating(3)">3★</button>
+            <button type="button" class="star-btn" data-val="2" onclick="setRating(2)">2★</button>
+            <button type="button" class="star-btn" data-val="1" onclick="setRating(1)">1★</button>
+          </div>
+          <div class="form-group">
+            <input type="text" id="reviewerName" class="form-control" placeholder="Your name / City" required />
+          </div>
+          <div class="form-group">
+            <input type="text" id="reviewComment" class="form-control" placeholder="Short feedback (optional)" />
+          </div>
+          <button type="submit" class="btn btn-call" style="width:100%;" data-en="Send Rating on WhatsApp" data-mr="व्हॉट्सॲपवर रेटिंग पाठवा">
+            Send Rating on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <strong>Saurabh Roadlines — Transport &amp; Logistics</strong><br />
+    Latur, Maharashtra | <a href="tel:+919423826780">+91 94238 26780</a>
+    <div class="footer-links" data-en="Booking details are shared only via WhatsApp/Phone for trip coordination."
+         data-mr="बुकिंग माहिती फक्त ट्रिप समन्वयासाठी फोन/व्हॉट्सॲपवर वापरली जाते.">
+      Booking details are shared only via WhatsApp/Phone for trip coordination.
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="floating-wa" href="https://wa.me/919423826780?text=Hello%20Saurabh%20Roadlines%2C%20I%20need%20transport%20support." target="_blank" rel="noopener noreferrer">
+    ● WhatsApp
+  </a>
+
+  <script>
+    const WA_NUMBER = "919423826780";
+    let currentLang = "en";
+    let selectedRating = 5;
+
+    function toggleLanguage() {
+      currentLang = currentLang === "en" ? "mr" : "en";
+      document.documentElement.lang = currentLang;
+      document.getElementById("langToggle").textContent = currentLang === "en" ? "मराठी" : "English";
+
+      document.querySelectorAll("[data-en][data-mr]").forEach((el) => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+    }
+
+    function selectVehicleAndScroll(vehicleName) {
+      const select = document.getElementById("vehicle");
+      select.value = vehicleName;
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function setRating(val) {
+      selectedRating = val;
+      document.querySelectorAll("#starPicker .star-btn").forEach((btn) => {
+        btn.classList.toggle("active", Number(btn.dataset.val) === val);
+      });
+    }
+
+    function submitToWhatsApp(event) {
+      event.preventDefault();
+      const btn = document.getElementById("bookingSubmitBtn");
+      btn.disabled = true;
+
+      const pickup = document.getElementById("pickup").value.trim();
+      const destination = document.getElementById("destination").value.trim();
+      const vehicle = document.getElementById("vehicle").value;
+      const pickupDate = document.getElementById("pickupDate").value;
+      const goodsType = document.getElementById("goodsType").value.trim() || "Not specified";
+      const weight = document.getElementById("weight").value.trim() || "Not specified";
+      const mobile = document.getElementById("mobile").value.trim();
+
+      const text = [
+        "Hello Saurabh Roadlines, Booking Request:",
+        `Pickup: ${pickup}`,
+        `Destination: ${destination}`,
+        `Vehicle: ${vehicle}`,
+        `Date: ${pickupDate}`,
+        `Goods: ${goodsType}`,
+        `Weight: ${weight} Tons`,
+        `Mobile: ${mobile}`
+      ].join("\n");
+
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+      setTimeout(() => { btn.disabled = false; }, 1200);
+    }
+
+    function submitReviewToWhatsApp(event) {
+      event.preventDefault();
+      const name = document.getElementById("reviewerName").value.trim();
+      const comment = document.getElementById("reviewComment").value.trim() || "Good service";
+      const text = `Saurabh Roadlines Rating: ${selectedRating}/5\nFrom: ${name}\nFeedback: ${comment}`;
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    }
+  </script>
+</body>
+</html>
